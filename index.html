@@ -162,10 +162,10 @@
     const IDLE_PHRASES = [
         "where are you 🥀",
         "chat dead as hell",
-        "hello?? anybody still at the keyboard?",
+        "you left me 🤡",
         "bro went afk for a whole minute 😭",
         "crickets in here...",
-        "did you fall asleep on the spacebar?"
+        "where are you?"
     ];
     const inputHistory = [];
     let historyIndex = -1;
@@ -593,6 +593,8 @@
             "of course not 😭",
             "definitely not.",
             "leave me alone troll",
+            "noob",
+            "shut up /j",
             () => generateMarkov(seed)
         ]);
     }
@@ -637,7 +639,7 @@
                 "hello",
                 "sumde here",
                 "back so soon? 😭",
-                "i was just thinking about you"
+                "finally someone in sax"
             ])
         },
         {
@@ -744,6 +746,7 @@
                 "morning",
                 "mornin'",
                 "good morning 🙂",
+                "i spept like a brick",
                 "still half asleep",
                 "morning already??"
             ])
@@ -756,7 +759,10 @@
                 "but does it run doom?",
                 "check datamath for that one",
                 "rule 907: never upgrade the OS",
-                "graphing or scientific?"
+                "does it run asm?",
+                "did you get it on ebay?",
+                "graphing or scientific?",
+                "did you jailbreak it?"
             ])
         },
         {
@@ -767,7 +773,9 @@
                 "at least it's there when the world collapses",
                 "don't forget closing parentheses",
                 "classic snake tutorial vibes",
-                "labels only go up to 2 chars"
+                "labels only go up to 2 chars",
+                "i hate interpreted langs",
+                "i can't vibe code ti basic"
             ])
         },
         {
@@ -778,6 +786,7 @@
                 "ERROR ON LINE 1: IndentationError",
                 "println() slander detected",
                 "watch out for << and >>",
+                "i don't like coding without SI ❤️‍🩹"
                 () => generateMarkov("code")
             ])
         },
@@ -789,7 +798,9 @@
                 "removing the battery resets ram, be careful",
                 "in today's economy??",
                 "hope your memory doesn't explode",
-                "check the archives"
+                "check the archives",
+                "validating OS loop?",
+                "ramiruviri?"
             ])
         },
         {
@@ -800,7 +811,8 @@
                 "if the homework doesn't teach anything new, it's bad",
                 "did you read the readme?",
                 "good luck with class",
-                "school wifi blocks everything"
+                "school wifi blocks everything",
+                "my teachers think my calculators are fun"
             ])
         },
         {
@@ -808,10 +820,12 @@
             regex: /\b(?:chatgpt|llm|ai\b|grok|copilot|neuralink)\b/i,
             action: () => randomChoice([
                 "i am definitely not an llm",
-                "don't copy and paste code from ai",
+                "don't copy and paste code from SI",
                 "it failed so confidently in all caps",
-                "ai generated??",
-                "not everything is ai"
+                "SI generated??",
+                "not everything is SI"
+                "I'm not SI"
+                "god i love SI 🤡"
             ])
         },
         {
@@ -821,7 +835,7 @@
                 "*gets banned for excessive caps lock*",
                 "just ping a moderator",
                 "bot abuse will get u banned",
-                "he got 1973'd",
+                "he got banned",
                 "calm down with the bans"
             ])
         },
@@ -829,7 +843,7 @@
             sound: 'social',
             regex: /\b(?:block(?:ed|ing)?\s+(?:him|her|them|you|everyone)|i\s+blocked)\b/i,
             action: () => randomChoice([
-                "you have now been blocked (not a mod just a regular person)",
+                "you have now been blocked",
                 "blocking everyone in protest",
                 "you can't react to blocked messages either",
                 "blocked for no reason",
@@ -844,6 +858,7 @@
                 "the 's' key popped off again",
                 "mechanical vs membrane debate",
                 "caps lock detected",
+                "chromebook keyboard sucks ass",
                 "good for gaming, bad for typing"
             ])
         },
@@ -853,6 +868,7 @@
             action: () => randomChoice([
                 "ubuntu is the best font",
                 "what font is that??",
+                "i hate arial",
                 "display name != username",
                 "once you change display name it relays",
                 "interesting username choice"
@@ -864,6 +880,7 @@
             action: () => randomChoice([
                 "[d] indicates talking on discord",
                 "irc or sax can't see it",
+                "keep spamming like that and you'll break the discord irc bridge",
                 "probably a webhook delay",
                 "bridged chat shenanigans",
                 "discord shows newest at the bottom"
@@ -877,7 +894,8 @@
                 "move it to botspam so it doesn't flood",
                 "we are not doing the bot takeover 😭",
                 "looks like spam to me",
-                "ignore the spammers"
+                "ignore the spammers",
+                "you're a spammer too ya know"
             ])
         },
         {
@@ -887,8 +905,10 @@
                 "i recognize almost every rickroll url 🙁",
                 "yeah right it's a url shortener",
                 "don't click random links",
+                "imagine getting rickrolled in the big 26",
                 "where does that link go?",
-                "never gonna give you up"
+                "never gonna give you up",
+                "get stickbugged"
             ])
         },
         {
@@ -899,6 +919,9 @@
                 "seems like a skill issue",
                 "try running it in an emulator",
                 "press the reset button",
+                "ask SI to fix it",
+                "SI can help you silly",
+                "skill issue",
                 "classic bug behavior"
             ])
         },
@@ -908,6 +931,9 @@
             action: () => randomChoice([
                 "plain waffles without syrup 😋",
                 "cauliflower sticks are rough",
+                "i'm so hungry",
+                "kerm's food is spoiled like usual",
+                "i like sausage",
                 "peanut butter jar = jar full of peanut butter",
                 "oreos are solid",
                 "my milk has chunks in it"
@@ -921,6 +947,9 @@
                 "i like finding people's timezones",
                 "why is there snow on the banner",
                 "4 degrees celsius outside??",
+                "canada > pooh-S-A",
+                "canada is so much better",
+                "no trump or epstein in canada",
                 "which timezone are you in?"
             ])
         },
@@ -931,6 +960,10 @@
                 "0.1 + 0.2 is definitely not 0.3",
                 "just use a modulo lol",
                 "e * pi = pie",
+                "1+1≠2",
+                "f my math homework",
+                "pre alg hard as hell",
+                "my math teacher likes my calcs",
                 "set theory is not for me",
                 "check the order of operations"
             ])
@@ -942,6 +975,7 @@
                 "i am 2 years old",
                 "started at age -9223372036854775808",
                 "not saying 😭",
+                "i'm 14 or fifteen.... actually don't worry about it",
                 "older than half the chat",
                 "age is just a number in hex"
             ])
@@ -952,7 +986,8 @@
             action: () => randomChoice([
                 "all good",
                 "no worries",
-                "you're fine, don't sweat it",
+                "not sorry",
+                "you're fine, don't sweat it. i'll only temp ban you",
                 "happens to everyone",
                 "apology accepted"
             ])
@@ -965,7 +1000,8 @@
                 "agreed",
                 "realest thing said today",
                 "true that",
-                "100%"
+                "100%",
+                "SI agrees"
             ])
         },
         {
