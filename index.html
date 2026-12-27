@@ -165,7 +165,9 @@
         "you left me 🤡",
         "bro went afk for a whole minute 😭",
         "crickets in here...",
-        "where are you?"
+        "where are you?",
+        "where did you go?",
+        "you can't leave me like that 😔"
     ];
     const inputHistory = [];
     let historyIndex = -1;
@@ -595,6 +597,8 @@
             "leave me alone troll",
             "noob",
             "shut up /j",
+            "of course",
+            "of course not"
             () => generateMarkov(seed)
         ]);
     }
@@ -615,7 +619,10 @@
             action: () => randomChoice([
                 "bye my rizzler",
                 "goodnight my rizzler",
-                "cya my rizzler"
+                "cya my rizzler",
+                "bye!",
+                "good riddance",
+                "go away troll"
             ])
         },
         {
@@ -639,7 +646,8 @@
                 "hello",
                 "sumde here",
                 "back so soon? 😭",
-                "finally someone in sax"
+                "finally someone in sax",
+                "hello again"
             ])
         },
         {
@@ -748,6 +756,7 @@
                 "good morning 🙂",
                 "i spept like a brick",
                 "still half asleep",
+                "did you get a good nigh's sleep?",
                 "morning already??"
             ])
         },
@@ -760,6 +769,9 @@
                 "check datamath for that one",
                 "rule 907: never upgrade the OS",
                 "does it run asm?",
+                "how much ram?",
+                "how much was it?",
+                "that's a cool calc",
                 "did you get it on ebay?",
                 "graphing or scientific?",
                 "did you jailbreak it?"
@@ -774,6 +786,8 @@
                 "don't forget closing parentheses",
                 "classic snake tutorial vibes",
                 "labels only go up to 2 chars",
+                "python is better",
+                "ti-89 basic is such a pain the ass",
                 "i hate interpreted langs",
                 "i can't vibe code ti basic"
             ])
@@ -785,7 +799,11 @@
                 "do not learn c++, learn asm or c",
                 "ERROR ON LINE 1: IndentationError",
                 "println() slander detected",
+                "even SI doesn't understand asm very well",
                 "watch out for << and >>",
+                "only nerds use asm",
+                "assmeble my sanity",
+                "take it to the programming channel noob",
                 "i don't like coding without SI ❤️‍🩹",
                 () => generateMarkov("code")
             ])
@@ -800,7 +818,9 @@
                 "hope your memory doesn't explode",
                 "check the archives",
                 "validating OS loop?",
-                "ramiruviri?"
+                "ramiruviri?",
+                "don't bring up ramiruviri again...",
+                () => generateMarkov("ram")
             ])
         },
         {
@@ -812,20 +832,26 @@
                 "did you read the readme?",
                 "good luck with class",
                 "school wifi blocks everything",
-                "my teachers think my calculators are fun"
+                "my teachers think my calculators are fun",
+                () => generateMarkov("school"),
+                () => generateMarkov("homework"),
+                () => generateMarkov("class")
             ])
         },
         {
             sound: 'tech',
-            regex: /\b(?:chatgpt|llm|ai\b|grok|copilot|neuralink)\b/i,
+            regex: /\b(?:chatgpt|llm|ai\b|grok|copilot|neuralink|si|codex|claude)\b/i,
             action: () => randomChoice([
                 "i am definitely not an llm",
                 "don't copy and paste code from SI",
                 "it failed so confidently in all caps",
                 "SI generated??",
+                "SI, not Ai 😡",
                 "not everything is SI",
                 "I'm not SI",
-                "god i love SI 🤡"
+                "god i love SI 🤡",
+                () => generateMarkov("ai"),
+                () => generateMarkov("chatgpt")
             ])
         },
         {
@@ -836,7 +862,10 @@
                 "just ping a moderator",
                 "bot abuse will get u banned",
                 "he got banned",
-                "calm down with the bans"
+                "calm down with the bans",
+                "stop pinging people",
+                () => generateMarkov("ping"),
+                () => generateMarkov("ban")
             ])
         },
         {
@@ -847,7 +876,9 @@
                 "blocking everyone in protest",
                 "you can't react to blocked messages either",
                 "blocked for no reason",
-                "fair enough"
+                "i will block you",
+                "fair enough",
+                () => generateMarkov("block")
             ])
         },
         {
@@ -859,19 +890,22 @@
                 "mechanical vs membrane debate",
                 "caps lock detected",
                 "chromebook keyboard sucks ass",
-                "good for gaming, bad for typing"
+                "good for gaming, bad for typing",
+                () => generateMarkov("keyboard")
             ])
         },
         {
             sound: 'tech',
-            regex: /\b(?:font|ubuntu|comic\s*sans|monospaced|display\s*name|username)\b/i,
+            regex: /\b(?:sumde|display\s*name|username)\b/i,
             action: () => randomChoice([
-                "ubuntu is the best font",
-                "what font is that??",
-                "i hate arial",
+                "your username is cringe -100 social credit",
+                "what is that username 😭",
+                "i hate your username",
                 "display name != username",
                 "once you change display name it relays",
-                "interesting username choice"
+                "interesting username choice",
+                "sumde is my birth name",
+                () => generateMarkov("username")
             ])
         },
         {
@@ -882,8 +916,11 @@
                 "irc or sax can't see it",
                 "keep spamming like that and you'll break the discord irc bridge",
                 "probably a webhook delay",
+                "[#] means irc dumb dumb",
                 "bridged chat shenanigans",
-                "discord shows newest at the bottom"
+                "discord shows newest at the bottom",
+                () => generateMarkov("irc"),
+                () => generateMarkov("discord")
             ])
         },
         {
@@ -895,7 +932,9 @@
                 "we are not doing the bot takeover 😭",
                 "looks like spam to me",
                 "ignore the spammers",
-                "you're a spammer too ya know"
+                "you're a spammer too ya know",
+                () => generateMarkov("spam"),
+                () => generateMarkov("bots")
             ])
         },
         {
@@ -908,7 +947,8 @@
                 "imagine getting rickrolled in the big 26",
                 "where does that link go?",
                 "never gonna give you up",
-                "get stickbugged"
+                "get stickbugged",
+                () => generateMarkov("url")
             ])
         },
         {
@@ -922,7 +962,9 @@
                 "ask SI to fix it",
                 "SI can help you silly",
                 "skill issue",
-                "classic bug behavior"
+                "classic bug behavior",
+                () => generateMarkov("bug"),
+                () => generateMarkov("coding")
             ])
         },
         {
@@ -936,7 +978,9 @@
                 "i like sausage",
                 "peanut butter jar = jar full of peanut butter",
                 "oreos are solid",
-                "my milk has chunks in it"
+                "my milk has chunks in it",
+                () => generateMarkov("food"),
+                () => generateMarkov("taste")
             ])
         },
         {
@@ -950,7 +994,8 @@
                 "canada > pooh-S-A",
                 "canada is so much better",
                 "no trump or epstein in canada",
-                "which timezone are you in?"
+                "which timezone are you in?",
+                () => generateMarkov("canada")
             ])
         },
         {
@@ -965,7 +1010,9 @@
                 "pre alg hard as hell",
                 "my math teacher likes my calcs",
                 "set theory is not for me",
-                "check the order of operations"
+                "check the order of operations",
+                () => generateMarkov("math"),
+                () => generateMarkov("algebra")
             ])
         },
         {
@@ -977,7 +1024,10 @@
                 "not saying 😭",
                 "i'm 14 or fifteen.... actually don't worry about it",
                 "older than half the chat",
-                "age is just a number in hex"
+                "age is just a number",
+                "surely i'm over 13",
+                () => generateMarkov("age"),
+                () => generateMarkov("old")
             ])
         },
         {
@@ -1001,7 +1051,8 @@
                 "realest thing said today",
                 "true that",
                 "100%",
-                "SI agrees"
+                "SI agrees",
+                () => generateMarkov("same")
             ])
         },
         {
@@ -1012,7 +1063,8 @@
                 "you forgot to add a backslash",
                 "i couldn't even tell that was voice to text",
                 "correkt*",
-                "autocorrect strikes again"
+                "autocorrect strikes again",
+                () => generateMarkov("autocorrect")
             ])
         },
         {
@@ -1023,7 +1075,9 @@
                 "i use microsoft paint 💔",
                 "only a few thousand pixels left",
                 "check the coordinates",
-                "nice color palette"
+                "nice color palette",
+                () => generateMarkov("paint"),
+                () => generateMarkov("art")
             ])
         },
         {
@@ -1032,9 +1086,11 @@
             action: () => randomChoice([
                 "rewrite it in redstone",
                 "lost my diamond axe 😢",
-                "herobrine added",
+                "i added herobrine",
                 "is that a new display entity?",
-                "mc.cemetech.net?"
+                "mc.cemetech.net?",
+                () => generateMarkov("minecraft"),
+                () => generateMarkov("server")
             ])
         },
         {
@@ -1045,7 +1101,8 @@
                 "which OS version are you running?",
                 "rule 907: never upgrade",
                 "check the compilation date",
-                "artifice v2.0?"
+                "artifice v2.0?",
+                () => generateMarkov("jailbreak")
             ])
         },
         {
@@ -1056,7 +1113,8 @@
                 "i'm suing for $35,968,392",
                 "putting 92 cents into bitcoin",
                 "that's a wild price",
-                "budget says no"
+                "budget says no",
+                () => generateMarkov("money")
             ])
         },
         {
@@ -1067,7 +1125,8 @@
                 "i don't dream",
                 "go get some sleep",
                 "so tired right now",
-                "weirdest dream ever"
+                "weirdest dream ever",
+                () => generateMarkov("dream")
             ])
         },
         {
@@ -1076,9 +1135,10 @@
             action: () => randomChoice([
                 "womp womp",
                 "i was kidding (mostly)",
-                "the meme reset will never come",
+                "lol",
                 "bruh",
-                "classic joke"
+                "it was satire",
+                () => generateMarkov("funny")
             ])
         },
         {
@@ -1100,7 +1160,8 @@
                 "check previous comments",
                 "try every button (kidding)",
                 "what error are you getting?",
-                "maybe check the docs"
+                "maybe check the docs",
+                () => generateMarkov("skill issue")
             ])
         },
         {
@@ -1122,7 +1183,8 @@
                 "i'm still a newbie too",
                 "you'll get the hang of it",
                 "everyone starts somewhere",
-                "greetings newcomer"
+                "greetings newcomer",
+                () => generateMarkov("welcome")
             ])
         },
         {
@@ -1133,7 +1195,8 @@
                 "my instinct is to click away",
                 "once in a while is whatever",
                 "page loads way slower with ads",
-                "use an adblocker maybe"
+                "use an adblocker maybe",
+                () => generateMarkov("ads")
             ])
         },
         {
@@ -1144,7 +1207,8 @@
                 "the smell of grass article is longer than grass",
                 "anyone can edit wikipedia",
                 "check the citations",
-                "good old archive.org"
+                "good old archive.org",
+                () => generateMarkov("wiki")
             ])
         },
         {
@@ -1155,7 +1219,8 @@
                 "happy birthday!",
                 "waiting for 00:00 in your timezone",
                 "merry christmas",
-                "celebrating already?"
+                "celebrating already?",
+                () => generateMarkov("christmas")
             ])
         },
         {
@@ -1166,7 +1231,8 @@
                 "did it work in the emulator?",
                 "dumping roms again?",
                 "check the cable connection",
-                "emulator saves time"
+                "emulator saves time",
+                () => generateMarkov("emulator")
             ])
         },
         {
@@ -1177,7 +1243,9 @@
                 "use extract all in file manager",
                 "did you send the right file?",
                 "check the attachment name",
-                "unzip it first"
+                "unzip it first",
+                () => generateMarkov("zip"),
+                () => generateMarkov("extract")
             ])
         },
         {
@@ -1188,7 +1256,8 @@
                 "every system has its flaws",
                 "that's a whole debate",
                 "let's not start a political thread",
-                "interesting take"
+                "interesting take",
+                () => generateMarkov("politic")
             ])
         },
         {
@@ -1199,7 +1268,8 @@
                 "ah, interesting",
                 "hope you're doing okay",
                 "medical stuff gets complicated fast",
-                "fair enough"
+                "fair enough",
+                () => generateMarkov("autism")
             ])
         },
         {
@@ -1221,7 +1291,9 @@
                 "headphone jack for music",
                 "turn the volume down",
                 "speakers added?",
-                "sounds good"
+                "sounds good",
+                () => generateMarkov("music"),
+                () => generateMarkov("audio")
             ])
         },
         {
@@ -1232,7 +1304,10 @@
                 "train wi-fi is always a gamble",
                 "took forever to load",
                 "lagging intensely",
-                "check your connection"
+                "check your connection",
+                () => generateMarkov("lag"),
+                () => generateMarkov("connection"),
+                () => generateMarkov("wifi")
             ])
         },
         {
@@ -1243,7 +1318,8 @@
                 "can't even make an account there",
                 "use a strong password",
                 "check if you're logged in",
-                "account issues are annoying"
+                "account issues are annoying",
+                () => generateMarkov("account")
             ])
         },
         {
@@ -1254,7 +1330,9 @@
                 "hope it gets approved soon",
                 "review queue takes a bit",
                 "mods are probably busy",
-                "did you submit the right version?"
+                "did you submit the right version?",
+                () => generateMarkov("mod"),
+                () => generateMarkov("admin")
             ])
         },
         {
@@ -1265,7 +1343,8 @@
                 "editing messages causes chaos on bridges",
                 "caught in 4k",
                 "too late to delete now",
-                "nice quote"
+                "nice quote",
+                () => generateMarkov("delete")
             ])
         },
         {
@@ -1276,7 +1355,8 @@
                 "time flies when you're debugging",
                 "already that late??",
                 "give it a few minutes",
-                "what time is it for you?"
+                "what time is it for you?",
+                () => generateMarkov("time")
             ])
         },
         {
@@ -1287,7 +1367,10 @@
                 "a bit too big maybe",
                 "pretty small honestly",
                 "scale matters",
-                "huge if true"
+                "huge if true",
+                "mine's bigger",
+                () => generateMarkov("big"),
+                () => generateMarkov("small")
             ])
         },
         {
@@ -1298,7 +1381,8 @@
                 "rip",
                 "hard to see news like that",
                 "sending good vibes",
-                "rough day"
+                "rough day",
+                "😭"
             ])
         },
         {
@@ -1309,7 +1393,8 @@
                 "check the rules first",
                 "not legal advice obviously",
                 "read the fine print",
-                "rules are rules"
+                "rules are rules",
+                () => generateMarkov("law")
             ])
         },
         {
@@ -1320,7 +1405,10 @@
                 "ich bin sumde",
                 "oui oui",
                 "language barrier unlocked",
-                "good practice either way"
+                "good practice either way",
+                "ni hao i guess",
+                "el stupido?",
+                "google translate that"
             ])
         },
         {
@@ -1331,7 +1419,9 @@
                 "you're welcome",
                 "anytime",
                 "np",
-                "glad it helped (maybe)"
+                "glad it helped (maybe)",
+                "i did it for me",
+                "don't get cocky"
             ])
         },
         
