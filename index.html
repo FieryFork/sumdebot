@@ -488,7 +488,7 @@
         const output = String(currentKey).split(/\s+/).filter(Boolean);
         if (output.length < 2) return output.join(" ") || "...";
 
-        const maxWords = 8 + Math.floor(Math.random() * 18); // 8 to 25 words
+        const maxWords = 8 + Math.floor(Math.random() * 35); // 8 to 25 words
         const wordCounts = new Map();
         for (const w of output) {
             wordCounts.set(w.toLowerCase(), (wordCounts.get(w.toLowerCase()) || 0) + 1);
