@@ -598,6 +598,14 @@
 
     // Regex Pattern Rules (Original + 200 Cemetech Discord Categories)
     const PATTERNS = [
+                { sound: 'tech', regex: /\bnobody|pray/i, action: () => "It been that day for me" },
+        { sound: 'tech', regext: /\bsorry|jackson/i, action: () => "I am for reaaal" },
+        { sound: 'tech', regext: /\bcalifornia/i, action: () => "Now let me welcome everybody to the wild, wild west" },
+        { sound: 'tech', regext: /\bscrub/i, action: () => "A scrub is a guy that can't get no love from me" },
+        { sound: 'tech', regext: /\bass|handprint/i, action: () => "I sent her back to her boyfriend with my handprint on her ass cheek" },
+        { sound: 'tech', regext: /\bpapercut/i, action: () => "Why does it feel like night today?" },
+        { sound: 'tech', regext: /\byacht/i, action: () => "Balls hangin low while I pop a bottle off a yacht" },
+        
         {
             sound: 'greeting',
             regex: /^(?:g+n+i+g+h+t+|good\s*night|nighty\s*night|night+|bye+|goodbye|c+y+a+|see\s*(?:ya|you)(?:\s+later)?|later+|peace(?:\s*out)?|im\s+out|i'm\s+out)\b/i,
@@ -1290,15 +1298,6 @@
             ])
         },
         
-        { sound: 'tech', regex: /\bnobody|pray/i, action: () => "It been that day for me" },
-        { sound: 'tech', regext: /\bsorry|jackson/i, action: () => "I am for reaaal" },
-        { sound: 'tech', regext: /\bcalifornia/i, action: () => "Now let me welcome everybody to the wild, wild west" },
-        { sound: 'tech', regext: /\bscrub/i, action: () => "A scrub is a guy that can't get no love from me" },
-        { sound: 'tech', regext: /\bass|handprint/i, action: () => "I sent her back to her boyfriend with my handprint on her ass cheek" },
-        { sound: 'tech', regext: /\bpapercut/i, action: () => "Why does it feel like night today?" },
-        { sound: 'tech', regext: /\byacht/i, action: () => "Balls hangin low while I pop a bottle off a yacht" },
-            
-
         { sound: 'tech', regex: /\bgfx_/i, action: () => randomChoice(["ADD gfx_FillPolygon()", "gfx_GetStringWidth saves lives", "graphx lib doing heavy lifting", "check the ce graphx docs", "draw some sprites already"]) },
         { sound: 'tech', regex: /\btilemap|sprite|spritesheet/i, action: () => randomChoice(["tilemap coordinates off by one again", "convert your sprites to 8bpp", "how many tiles is that", "sprite clipping is always fun", "looks clean on the lcd"]) },
         { sound: 'tech', regex: /\bpalette|palettes|rgb565|1555/i, action: () => randomChoice(["palette index 0 is transparent usually", "rgb565 conversion moment", "make a custom palette for it", "colors look slightly cursed", "did you pack the palette"]) },
